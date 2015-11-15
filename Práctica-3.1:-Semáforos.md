@@ -20,7 +20,7 @@ hardware).
 
 En esta práctica vamos a hacer uso de un semáforo para conseguir exclusión mutua en la práctica 2.1.
 
-* Haz una copia de la práctica 2.3 y llámala Semaforos. Renombra la clase principal a ese mismo nombre.
+* Haz una copia de la [práctica 2.3](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-03) y llámala Semaforos. Renombra la clase principal a ese mismo nombre.
 
 * Sustituye el atributo _turno por uno de tipo Semaphore, inicializalo con el valor 1 y reparto justo.
 
