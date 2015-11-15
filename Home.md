@@ -11,4 +11,5 @@ car una solución hardware, y buscar ayuda en el sistema Operativo (o en el leng
 
 El capítulo anterior se centró únicamente en los dos primeros tipos. Aunque algunas de las soluciones eran funcionales, todas sufrían de algún problema, como la necesidad de conocer a las hebras, estar limitados a dos hebras, posibilidad de inanición en caso de contención, o espera activa.
 
-[a](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
+1. [Práctica 3.1: Semáforos
+](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
