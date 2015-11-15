@@ -8,9 +8,9 @@ Para eso, condensó las opciones de cooperación en el envío de señales entre 
 Aunque más adelante veremos todas las implicaciones de este formalismo) como primera toma de contacto lo mejor es considerar a un semáforo como una estructura de datos que tiene dos elementos: un contador (número
 natural)) y una cola de procesos. Se plantean únicamente tres Operaciones (todas atómicas) sobre un semáforo:
 
-* Inicializar el contador con un valor no negativo (al deñnir el semáforo).
-* Operación acquire() (wait() 0 PO): se decrementa el contador. Si es negativo, se añade la hebra actual en la cola y se suspende.
-* Operación release() (signal() o V): se incrementa el contador. Si el valor no es positivo, se despierta la siguiente hebra en la cola.
+* Inicializar el contador con un valor no negativo (al definir el semáforo).
+* Operación _**acquire()**_ (`wait()` o `P()`: se decrementa el contador. Si es negativo, se añade la hebra actual en la cola y se suspende.
+* Operación_** release()**_ (signal() o `V()`: se incrementa el contador. Si el valor no es positivo, se despierta la siguiente hebra en la cola.
 
 El contador de un semáforo indica el “número de slots libres para hacer uso de un recurso compartido” ( permite en terminología Java). Para controlar el acceso a una sección crítica se utilizan por tanto semáforos binarios, es
 decir semáforos cuyos contadores se inicializan con 1. El uso de semáforos generales es útil, por ejemplo, para controlar el acceso a un conjunto de impresoras iguales.
