@@ -10,7 +10,7 @@ natural)) y una cola de procesos. Se plantean únicamente tres Operaciones (toda
 
 * Inicializar el contador con un valor no negativo (al definir el semáforo).
 * Operación _**acquire()**_ (`wait()` o `P()`: se decrementa el contador. Si es negativo, se añade la hebra actual en la cola y se suspende.
-* Operación_** release()**_ (signal() o `V()`: se incrementa el contador. Si el valor no es positivo, se despierta la siguiente hebra en la cola.
+* Operación _** release()**_ (signal() o `V()`: se incrementa el contador. Si el valor no es positivo, se despierta la siguiente hebra en la cola.
 
 El contador de un semáforo indica el “número de slots libres para hacer uso de un recurso compartido” ( permite en terminología Java). Para controlar el acceso a una sección crítica se utilizan por tanto semáforos binarios, es
 decir semáforos cuyos contadores se inicializan con 1. El uso de semáforos generales es útil, por ejemplo, para controlar el acceso a un conjunto de impresoras iguales.
