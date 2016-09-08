@@ -31,6 +31,8 @@ la excepción `InterruptedException` que tendríamos que procesar de alguna form
 
 * Prueba la práctica. ¿Funciona bien?
 
+> Sí
+
 La implementación del semáforo garantiza que sólo un proceso podrá tenerlo adquirido en un determinado momento (al ser binario)? y además si una hebra intenta conseguirlo cuando esta bloqueado, quedará suspendida sin consumir procesador. Por tanto) el programa funcionará correctamente.
 
 Nuestro programa ahora mismo es demasiado rápido como para poder analizar los estados por los que atraviesan las hebras.
