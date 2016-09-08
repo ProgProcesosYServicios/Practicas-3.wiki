@@ -232,9 +232,14 @@ Para solucionarlo, podemos modificar ambos métodos y llamar al método `release
 	public void pon(int v) {
 		_mutex.acquireUninterruptibly();
 
+		try {
+		// [ Código original ...]
+		}
+		finally{
+		  _mutex.release();
+		}
+
 		
-		
-		_mutex.release();
 	} // pon
 ```
 
