@@ -64,7 +64,7 @@ ra perjudicial (y quizá salga a la luz en el peor momento). Merece la pena refl
 
 Gracias a que vacia() y estaLlena() solo leen un atributo, y que ese atributo sólo se modifica una vez en los métodos pon() y quíta() no es necesario llamarlos en exclusión mútua sobre la cola. Sin embargo, la existencia
 de múltiples productores 0 múltiples consumidores ocasiona condiciones de carrera. Desde que un productor comprueba que tiene hueco para añadir un elemento nuevo hasta que lo añade pasa un tiempo durante el cual la
-condición `podría cambiar`.
+condición _podría cambiar_.
 
-
+Para resolverlo una opción sería usar un semáforo más, compartido entre el productor y el consumidor, que se adquiriera antes de entrar en la espera activa y se liberara tras añadir o eliminar el elemento. ¿Funcionaría?
 
