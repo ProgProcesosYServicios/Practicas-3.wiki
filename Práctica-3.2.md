@@ -7,10 +7,10 @@ Con este problema debe lidiar, por ejemplo, el sistema operativo cuando se conec
 
 ```$ cat miFichero I more```
 
-En esta primera versión, crearemos una clase ColaConLímite que implementará la cola circular soportando un almacenamiento máximo de 16 valores. Los métodos para añadir y eliminar valores los llamaremos pon() y
-quita(). Si pon() no puede añadir el valor porque la cola está llena, o si quita() no puede devolver un valor porque esta vacía) ambos generaran una excepción.
+En esta primera versión, crearemos una clase _ColaConLímite_ que implementará la cola circular soportando un almacenamiento máximo de 16 valores. Los métodos para añadir y eliminar valores los llamaremos `pon()` y
+`quita()`. Si `pon()` no puede añadir el valor porque la cola está llena, o si `quita()` no puede devolver un valor porque esta vacía) ambos generaran una excepción.
 
-* Crea un nuevo proyecto y llamalo ProductorConsumidor1nsistentes.
+* Crea un nuevo proyecto y llamalo `ProductorConsumidor1nsistentes`.
 
 * Crea una nueva clase con el mismo nombre.
 
