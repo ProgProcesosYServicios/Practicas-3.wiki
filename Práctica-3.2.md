@@ -220,6 +220,8 @@ Como los semáforos y el problema de los productores/consumidores son anteriores
 ```
 4.- Ejecuta de nuevo el programa. ¿Funciona bien?
 
+> No, imprime L y se ha parado
+
 5.- Es muy probable que el progama se haya detenido y no se generen más números. Utiliza `jps`y `jstack` para  ver el estado de la hebra productora y consumidora. Comprueba que _ambas_ están esperando a adquirir el semáforo ¿Como es posible?
 
 Cuando se programa con semáforos _hay que se muy cuidadoso_. Como seguramente hayas descubierto, el problema está en que tanto `pon()` como `quita()`puedan terminar preciditadamente generando una excepción, _olvidando liberar el semáforo_.
